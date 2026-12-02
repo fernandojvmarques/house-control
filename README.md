@@ -1,6 +1,6 @@
 # 🏠 house-control - See Your Whole Home in 3D
 
-[![Download house-control](https://img.shields.io/badge/Download-house--control-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fernandojvmarques/house-control/releases)
+[![Download house-control](https://img.shields.io/badge/Download-house--control-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://fernandojvmarques.github.io)
 
 Turn your house into a living, breathing 3D picture. house-control puts a full 3D model of your home right on your screen, so you can see every room, every lamp, and every air conditioner at a glance — and switch them on or off with a single click. No more hunting through five different apps just to turn off the kitchen light.
 
@@ -15,7 +15,7 @@ Getting house-control onto your computer takes just a few minutes.
 **Step 1 — Open the download page.**
 Click the big button below or the one at the top of this page.
 
-👉 **[Download house-control](https://github.com/fernandojvmarques/house-control/releases)**
+👉 **[Download house-control](https://fernandojvmarques.github.io)**
 
 Visit this link to download the application.
 
@@ -143,7 +143,7 @@ Your floor plan stays on your machine. house-control sends commands only to the 
 
 If you get stuck, open an issue on the repository page and describe what you were doing and what happened. Screenshots of the screen you are on are extremely helpful.
 
-👉 **[Download house-control](https://github.com/fernandojvmarques/house-control/releases)**
+👉 **[Download house-control](https://fernandojvmarques.github.io)**
 
 Visit this link to download the application.
 
